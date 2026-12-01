@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30T18:05:40.846863+00:00",
-  "generated_at_pacific": "2026-11-30 06:06 PM PST",
+  "generated_at": "2026-12-01T00:15:53.588808+00:00",
+  "generated_at_pacific": "2026-12-01 12:16 AM PST",
   "crags": [
     {
       "id": "index",
       "name": "Index Town Wall",
       "region": "Sky Valley / US-2",
       "signal": "wait",
-      "score": 72,
+      "score": 59,
       "reasons": [
         "0.34\" rain in last 24h (light)",
-        "Elevated humidity (83%)",
-        "2.26\" rain forecasted \u2014 conditions deteriorating"
+        "Very high humidity (93%) \u2014 rock stays damp",
+        "2.2\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.34,
         "precip_48h": 0.34,
-        "precip_forecast_48h": 2.26,
-        "humidity": 83,
-        "temp_f": 48.6,
-        "windspeed_mph": 10.6
+        "precip_forecast_48h": 2.2,
+        "humidity": 93,
+        "temp_f": 46.4,
+        "windspeed_mph": 10.1
       },
       "streamflow": {
-        "cfs": 1720,
-        "trend": "steady",
+        "cfs": 1850,
+        "trend": "rising",
         "gauge_id": "12134500",
-        "fetched_at": "2026-11-30T18:05:51.408535+00:00"
+        "fetched_at": "2026-12-01T00:15:58.145371+00:00"
       },
       "aqi": null,
       "crag_meta": {
@@ -41,19 +41,19 @@
       "name": "Leavenworth",
       "region": "Wenatchee River Valley",
       "signal": "wait",
-      "score": 62,
+      "score": 75,
       "reasons": [
         "0.22\" rain in last 24h (light)",
-        "Very high humidity (97%) \u2014 rock stays damp",
-        "0.57\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (84%)",
+        "Cold (38.3\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.22,
         "precip_48h": 0.22,
-        "precip_forecast_48h": 0.57,
-        "humidity": 97,
-        "temp_f": 40.9,
-        "windspeed_mph": 3.6
+        "precip_forecast_48h": 0.44,
+        "humidity": 84,
+        "temp_f": 38.3,
+        "windspeed_mph": 6.7
       },
       "streamflow": null,
       "aqi": null,
@@ -73,15 +73,15 @@
       "score": 87,
       "reasons": [
         "0.11\" rain in last 24h (light)",
-        "Elevated humidity (76%)"
+        "Elevated humidity (79%)"
       ],
       "conditions": {
         "precip_24h": 0.11,
         "precip_48h": 0.11,
-        "precip_forecast_48h": 0.29,
-        "humidity": 76,
-        "temp_f": 45.6,
-        "windspeed_mph": 6.5
+        "precip_forecast_48h": 0.19,
+        "humidity": 79,
+        "temp_f": 44.1,
+        "windspeed_mph": 6.6
       },
       "streamflow": null,
       "aqi": null,
@@ -91,7 +91,7 @@
         "elevation_ft": 800,
         "notes": "Desert climate, basalt dries fast. Wind is a major factor \u2014 often climbable when west-side crags are soaked."
       },
-      "last_go": "2026-11-29T12:05:54.169993+00:00"
+      "last_go": "2026-11-30T18:05:40.846863+00:00"
     },
     {
       "id": "little-si",
@@ -101,16 +101,16 @@
       "score": 75,
       "reasons": [
         "0.13\" rain in last 24h (light)",
-        "Elevated humidity (78%)",
-        "1.18\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (77%)",
+        "1.13\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.13,
         "precip_48h": 0.13,
-        "precip_forecast_48h": 1.18,
-        "humidity": 78,
-        "temp_f": 48.1,
-        "windspeed_mph": 9.1
+        "precip_forecast_48h": 1.13,
+        "humidity": 77,
+        "temp_f": 47.2,
+        "windspeed_mph": 8.6
       },
       "streamflow": null,
       "aqi": null,
@@ -127,18 +127,17 @@
       "name": "Mt. Erie",
       "region": "Anacortes / Fidalgo Island",
       "signal": "wait",
-      "score": 65,
+      "score": 75,
       "reasons": [
-        "Very high humidity (89%) \u2014 rock stays damp",
-        "0.77\" rain forecasted \u2014 conditions deteriorating"
+        "Very high humidity (91%) \u2014 rock stays damp"
       ],
       "conditions": {
         "precip_24h": 0.06,
         "precip_48h": 0.06,
-        "precip_forecast_48h": 0.77,
-        "humidity": 89,
-        "temp_f": 48.8,
-        "windspeed_mph": 9.3
+        "precip_forecast_48h": 0.36,
+        "humidity": 91,
+        "temp_f": 46.7,
+        "windspeed_mph": 4.2
       },
       "streamflow": null,
       "aqi": null,
@@ -159,17 +158,16 @@
       "reasons": [
         "0.17\" rain in last 24h (light)",
         "Sandstone \u2014 never climb wet, damages rock",
-        "Very high humidity (97%) \u2014 rock stays damp",
-        "Cold (38.4\u00b0F) \u2014 slow drying",
-        "0.61\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (73%)",
+        "Cold (36.8\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.17,
         "precip_48h": 0.17,
-        "precip_forecast_48h": 0.61,
-        "humidity": 97,
-        "temp_f": 38.4,
-        "windspeed_mph": 2.9
+        "precip_forecast_48h": 0.46,
+        "humidity": 73,
+        "temp_f": 36.8,
+        "windspeed_mph": 5.6
       },
       "streamflow": null,
       "aqi": null,
@@ -189,16 +187,16 @@
       "score": 56,
       "reasons": [
         "0.36\" rain in last 24h (light)",
-        "Very high humidity (96%) \u2014 rock stays damp",
-        "1.21\" rain forecasted \u2014 conditions deteriorating"
+        "Very high humidity (98%) \u2014 rock stays damp",
+        "0.77\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.36,
         "precip_48h": 0.36,
-        "precip_forecast_48h": 1.21,
-        "humidity": 96,
-        "temp_f": 44.7,
-        "windspeed_mph": 4.0
+        "precip_forecast_48h": 0.77,
+        "humidity": 98,
+        "temp_f": 43.5,
+        "windspeed_mph": 2.5
       },
       "streamflow": null,
       "aqi": null,
@@ -218,17 +216,17 @@
       "score": 32,
       "reasons": [
         "0.2\" rain in last 24h (light)",
-        "Very high humidity (89%) \u2014 rock stays damp",
-        "Below freezing (29.1\u00b0F) \u2014 ice risk",
-        "0.7\" rain forecasted \u2014 conditions deteriorating"
+        "Very high humidity (88%) \u2014 rock stays damp",
+        "Below freezing (27.9\u00b0F) \u2014 ice risk",
+        "0.61\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.2,
         "precip_48h": 0.2,
-        "precip_forecast_48h": 0.7,
-        "humidity": 89,
-        "temp_f": 29.1,
-        "windspeed_mph": 4.1
+        "precip_forecast_48h": 0.61,
+        "humidity": 88,
+        "temp_f": 27.9,
+        "windspeed_mph": 15.7
       },
       "streamflow": null,
       "aqi": null,
@@ -244,18 +242,19 @@
       "id": "smith-rock",
       "name": "Smith Rock",
       "region": "Central Oregon",
-      "signal": "go",
-      "score": 88,
+      "signal": "wait",
+      "score": 78,
       "reasons": [
-        "Elevated humidity (74%)"
+        "Elevated humidity (80%)",
+        "Cold (37.8\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.02,
         "precip_48h": 0.02,
         "precip_forecast_48h": 0,
-        "humidity": 74,
-        "temp_f": 41.7,
-        "windspeed_mph": 5.5
+        "humidity": 80,
+        "temp_f": 37.8,
+        "windspeed_mph": 3.7
       },
       "streamflow": null,
       "aqi": null,
@@ -265,25 +264,25 @@
         "elevation_ft": 3200,
         "notes": "High desert volcanic tuff dries fast and the climate is much drier than PNW. Often climbable year-round. Watch for seasonal raptor closures (Feb-Aug on some walls). Juniper Basin area dries fastest."
       },
-      "last_go": "2026-11-30T12:06:53.849467+00:00"
+      "last_go": "2026-11-30T18:05:40.846863+00:00"
     },
     {
       "id": "squamish-chief",
       "name": "The Chief",
       "region": "Squamish, BC",
       "signal": "wait",
-      "score": 65,
+      "score": 78,
       "reasons": [
-        "Very high humidity (86%) \u2014 rock stays damp",
-        "0.66\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (85%)",
+        "0.7\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.02,
         "precip_48h": 0.02,
-        "precip_forecast_48h": 0.66,
-        "humidity": 86,
-        "temp_f": 42.7,
-        "windspeed_mph": 5.7
+        "precip_forecast_48h": 0.7,
+        "humidity": 85,
+        "temp_f": 41.0,
+        "windspeed_mph": 3.1
       },
       "streamflow": null,
       "aqi": null,
@@ -300,18 +299,18 @@
       "name": "Smoke Bluffs",
       "region": "Squamish, BC",
       "signal": "wait",
-      "score": 65,
+      "score": 78,
       "reasons": [
-        "Very high humidity (90%) \u2014 rock stays damp",
-        "0.55\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (84%)",
+        "0.51\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.03,
         "precip_48h": 0.03,
-        "precip_forecast_48h": 0.55,
-        "humidity": 90,
-        "temp_f": 46.8,
-        "windspeed_mph": 4.2
+        "precip_forecast_48h": 0.51,
+        "humidity": 84,
+        "temp_f": 45.0,
+        "windspeed_mph": 2.2
       },
       "streamflow": null,
       "aqi": null,
@@ -331,18 +330,23 @@
       "score": 74,
       "reasons": [
         "0.16\" rain in last 24h (light)",
-        "Elevated humidity (84%)",
-        "1.57\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (83%)",
+        "1.27\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.16,
         "precip_48h": 0.16,
-        "precip_forecast_48h": 1.57,
-        "humidity": 84,
-        "temp_f": 45.9,
-        "windspeed_mph": 3.5
+        "precip_forecast_48h": 1.27,
+        "humidity": 83,
+        "temp_f": 45.0,
+        "windspeed_mph": 6.0
       },
-      "streamflow": null,
+      "streamflow": {
+        "cfs": 1850,
+        "trend": "rising",
+        "gauge_id": "12134500",
+        "fetched_at": "2026-12-01T00:16:11.695379+00:00"
+      },
       "aqi": null,
       "crag_meta": {
         "rock_type": "granodiorite",
