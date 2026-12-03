@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T18:06:41.367411+00:00",
-  "generated_at_pacific": "2026-12-02 06:07 PM PST",
+  "generated_at": "2026-12-03T00:16:30.632431+00:00",
+  "generated_at_pacific": "2026-12-03 12:16 AM PST",
   "crags": [
     {
       "id": "index",
@@ -14,16 +14,16 @@
       "conditions": {
         "precip_24h": 0.47,
         "precip_48h": 1.86,
-        "precip_forecast_48h": 0.2,
-        "humidity": 65,
-        "temp_f": 43.3,
-        "windspeed_mph": 5.4
+        "precip_forecast_48h": 0.34,
+        "humidity": 45,
+        "temp_f": 44.3,
+        "windspeed_mph": 4.1
       },
       "streamflow": {
-        "cfs": 3550,
-        "trend": "falling",
+        "cfs": 3260,
+        "trend": "rising",
         "gauge_id": "12134500",
-        "fetched_at": "2026-12-02T18:06:55.034871+00:00"
+        "fetched_at": "2026-12-03T00:16:38.841426+00:00"
       },
       "aqi": null,
       "crag_meta": {
@@ -32,7 +32,7 @@
         "elevation_ft": 900,
         "notes": "Granite dries fast. Lower Wall sheds water quickly; Upper Wall slower after heavy rain."
       },
-      "last_go": "2026-11-30T12:06:53.849467+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "leavenworth",
@@ -41,16 +41,16 @@
       "signal": "wait",
       "score": 78,
       "reasons": [
-        "Elevated humidity (78%)",
-        "Cold (36.8\u00b0F) \u2014 slow drying"
+        "Elevated humidity (83%)",
+        "Cold (35.2\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.46,
-        "precip_forecast_48h": 0.19,
-        "humidity": 78,
-        "temp_f": 36.8,
-        "windspeed_mph": 7.2
+        "precip_forecast_48h": 0.2,
+        "humidity": 83,
+        "temp_f": 35.2,
+        "windspeed_mph": 7.6
       },
       "streamflow": null,
       "aqi": null,
@@ -69,16 +69,16 @@
       "signal": "wait",
       "score": 78,
       "reasons": [
-        "Elevated humidity (73%)",
-        "Cold (38.3\u00b0F) \u2014 slow drying"
+        "Elevated humidity (85%)",
+        "Cold (35.5\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.19,
-        "precip_forecast_48h": 0.12,
-        "humidity": 73,
-        "temp_f": 38.3,
-        "windspeed_mph": 3.4
+        "precip_forecast_48h": 0.16,
+        "humidity": 85,
+        "temp_f": 35.5,
+        "windspeed_mph": 7.5
       },
       "streamflow": null,
       "aqi": null,
@@ -102,10 +102,10 @@
       "conditions": {
         "precip_24h": 0.02,
         "precip_48h": 0.42,
-        "precip_forecast_48h": 0.09,
-        "humidity": 50,
-        "temp_f": 44.0,
-        "windspeed_mph": 6.4
+        "precip_forecast_48h": 0.2,
+        "humidity": 43,
+        "temp_f": 44.6,
+        "windspeed_mph": 2.3
       },
       "streamflow": null,
       "aqi": null,
@@ -115,7 +115,7 @@
         "elevation_ft": 1200,
         "notes": "Wetter microclimate than Index. Higher humidity typical. Needs more drying time."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "mt-erie",
@@ -125,15 +125,15 @@
       "score": 80,
       "reasons": [
         "0.29\" rain in last 24h (light)",
-        "Elevated humidity (76%)"
+        "Elevated humidity (82%)"
       ],
       "conditions": {
         "precip_24h": 0.29,
         "precip_48h": 0.53,
-        "precip_forecast_48h": 0.42,
-        "humidity": 76,
-        "temp_f": 41.0,
-        "windspeed_mph": 8.8
+        "precip_forecast_48h": 0.32,
+        "humidity": 82,
+        "temp_f": 42.9,
+        "windspeed_mph": 9.8
       },
       "streamflow": null,
       "aqi": null,
@@ -143,7 +143,7 @@
         "elevation_ft": 1270,
         "notes": "Island climate \u2014 high humidity, slow drying. Needs 48h+ after rain to be reliable."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "peshastin",
@@ -153,16 +153,16 @@
       "score": 0,
       "reasons": [
         "Sandstone \u2014 never climb wet, damages rock",
-        "Elevated humidity (83%)",
-        "Cold (33.9\u00b0F) \u2014 slow drying"
+        "Very high humidity (88%) \u2014 rock stays damp",
+        "Cold (32.6\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.46,
-        "precip_forecast_48h": 0.18,
-        "humidity": 83,
-        "temp_f": 33.9,
-        "windspeed_mph": 1.7
+        "precip_forecast_48h": 0.26,
+        "humidity": 88,
+        "temp_f": 32.6,
+        "windspeed_mph": 3.7
       },
       "streamflow": null,
       "aqi": null,
@@ -186,10 +186,10 @@
       "conditions": {
         "precip_24h": 0.03,
         "precip_48h": 0.42,
-        "precip_forecast_48h": 0.11,
-        "humidity": 50,
-        "temp_f": 42.0,
-        "windspeed_mph": 8.8
+        "precip_forecast_48h": 0.19,
+        "humidity": 53,
+        "temp_f": 42.2,
+        "windspeed_mph": 7.5
       },
       "streamflow": null,
       "aqi": null,
@@ -199,25 +199,26 @@
         "elevation_ft": 1400,
         "notes": "Closest sport climbing to Seattle. Metamorphic andesite dries slower than granite. Many walls face north or are shaded by forest \u2014 factor in extra drying time. Deception Crags is most popular; Far Side and Mt Washington have longer approaches."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "castle-rock",
       "name": "Castle Rock",
       "region": "Tumwater Canyon / US-2",
       "signal": "wait",
-      "score": 63,
+      "score": 51,
       "reasons": [
         "0.52\" rain in last 48h",
-        "Below freezing (20.0\u00b0F) \u2014 ice risk"
+        "Elevated humidity (74%)",
+        "Below freezing (21.5\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.52,
-        "precip_forecast_48h": 0.24,
-        "humidity": 63,
-        "temp_f": 20.0,
-        "windspeed_mph": 8.1
+        "precip_forecast_48h": 0.35,
+        "humidity": 74,
+        "temp_f": 21.5,
+        "windspeed_mph": 9.6
       },
       "streamflow": null,
       "aqi": null,
@@ -236,15 +237,15 @@
       "signal": "go",
       "score": 90,
       "reasons": [
-        "Cold (35.1\u00b0F) \u2014 slow drying"
+        "Cold (32.4\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0,
         "precip_forecast_48h": 0,
-        "humidity": 51,
-        "temp_f": 35.1,
-        "windspeed_mph": 1.9
+        "humidity": 56,
+        "temp_f": 32.4,
+        "windspeed_mph": 6.3
       },
       "streamflow": null,
       "aqi": null,
@@ -254,7 +255,7 @@
         "elevation_ft": 3200,
         "notes": "High desert volcanic tuff dries fast and the climate is much drier than PNW. Often climbable year-round. Watch for seasonal raptor closures (Feb-Aug on some walls). Juniper Basin area dries fastest."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "squamish-chief",
@@ -264,16 +265,16 @@
       "score": 62,
       "reasons": [
         "0.11\" rain in last 24h (light)",
-        "Very high humidity (89%) \u2014 rock stays damp",
-        "Cold (35.3\u00b0F) \u2014 slow drying"
+        "Very high humidity (94%) \u2014 rock stays damp",
+        "Cold (36.4\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.11,
         "precip_48h": 0.37,
-        "precip_forecast_48h": 0.14,
-        "humidity": 89,
-        "temp_f": 35.3,
-        "windspeed_mph": 3.3
+        "precip_forecast_48h": 0.17,
+        "humidity": 94,
+        "temp_f": 36.4,
+        "windspeed_mph": 2.8
       },
       "streamflow": null,
       "aqi": null,
@@ -292,15 +293,15 @@
       "signal": "go",
       "score": 88,
       "reasons": [
-        "Elevated humidity (77%)"
+        "Elevated humidity (83%)"
       ],
       "conditions": {
         "precip_24h": 0.09,
         "precip_48h": 0.24,
-        "precip_forecast_48h": 0.2,
-        "humidity": 77,
-        "temp_f": 41.6,
-        "windspeed_mph": 6.4
+        "precip_forecast_48h": 0.32,
+        "humidity": 83,
+        "temp_f": 42.5,
+        "windspeed_mph": 4.5
       },
       "streamflow": null,
       "aqi": null,
@@ -310,7 +311,7 @@
         "elevation_ft": 600,
         "notes": "The local's playground \u2014 lower elevation, well-traveled, and significantly faster-drying than The Chief. Often climbable a day after rain clears when the Chief is still weeping. Varied aspects mean some walls see sun most of the day. One of the best urban crags in North America."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     },
     {
       "id": "miller-river",
@@ -324,12 +325,17 @@
       "conditions": {
         "precip_24h": 0.11,
         "precip_48h": 0.76,
-        "precip_forecast_48h": 0.16,
-        "humidity": 51,
-        "temp_f": 43.0,
-        "windspeed_mph": 3.6
+        "precip_forecast_48h": 0.29,
+        "humidity": 43,
+        "temp_f": 43.4,
+        "windspeed_mph": 4.6
       },
-      "streamflow": null,
+      "streamflow": {
+        "cfs": 3260,
+        "trend": "rising",
+        "gauge_id": "12134500",
+        "fetched_at": "2026-12-03T00:16:45.958660+00:00"
+      },
       "aqi": null,
       "crag_meta": {
         "rock_type": "granodiorite",
@@ -337,7 +343,7 @@
         "elevation_ft": 1266,
         "notes": "Deep forest setting, slow drying. 6 sub-areas: Morpheus, Paradise, Prospect, Hideout, Jungle Gym, Apex. 205 problems. Needs significant dry time after rain."
       },
-      "last_go": "2026-12-02T12:09:06.239516+00:00"
+      "last_go": "2026-12-02T18:06:41.367411+00:00"
     }
   ]
 }
