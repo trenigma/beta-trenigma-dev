@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:13:10.522837+00:00",
-  "generated_at_pacific": "2026-12-10 12:13 AM PST",
+  "generated_at": "2026-12-10T06:09:19.922228+00:00",
+  "generated_at_pacific": "2026-12-10 06:09 AM PST",
   "crags": [
     {
       "id": "index",
@@ -10,18 +10,23 @@
       "score": 19,
       "reasons": [
         "1.48\" rain in last 24h",
-        "Elevated humidity (84%)",
-        "2.3\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (77%)",
+        "1.9\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 1.48,
         "precip_48h": 1.81,
-        "precip_forecast_48h": 2.3,
-        "humidity": 84,
-        "temp_f": 49.0,
-        "windspeed_mph": 9.2
+        "precip_forecast_48h": 1.9,
+        "humidity": 77,
+        "temp_f": 50.4,
+        "windspeed_mph": 11.8
       },
-      "streamflow": null,
+      "streamflow": {
+        "cfs": 18300,
+        "trend": "falling",
+        "gauge_id": "12134500",
+        "fetched_at": "2026-12-10T06:09:30.153137+00:00"
+      },
       "aqi": null,
       "crag_meta": {
         "rock_type": "granite",
@@ -43,10 +48,10 @@
       "conditions": {
         "precip_24h": 0.43,
         "precip_48h": 0.43,
-        "precip_forecast_48h": 0.21,
-        "humidity": 57,
-        "temp_f": 43.6,
-        "windspeed_mph": 6.2
+        "precip_forecast_48h": 0.27,
+        "humidity": 65,
+        "temp_f": 40.2,
+        "windspeed_mph": 5.0
       },
       "streamflow": null,
       "aqi": null,
@@ -56,24 +61,24 @@
         "elevation_ft": 1100,
         "notes": "Rain shadow effect \u2014 dries significantly faster than west-side crags. Icicle Canyon blocks moisture."
       },
-      "last_go": "2026-12-09T18:05:25.816193+00:00"
+      "last_go": "2026-12-10T00:13:10.522837+00:00"
     },
     {
       "id": "vantage",
       "name": "Vantage",
       "region": "Columbia River Gorge",
       "signal": "go",
-      "score": 100,
+      "score": 88,
       "reasons": [
-        "Dry conditions, good temps"
+        "Elevated humidity (71%)"
       ],
       "conditions": {
         "precip_24h": 0.1,
         "precip_48h": 0.1,
-        "precip_forecast_48h": 0.02,
-        "humidity": 66,
-        "temp_f": 46.8,
-        "windspeed_mph": 0.7
+        "precip_forecast_48h": 0.03,
+        "humidity": 71,
+        "temp_f": 47.3,
+        "windspeed_mph": 8.3
       },
       "streamflow": null,
       "aqi": null,
@@ -83,7 +88,7 @@
         "elevation_ft": 800,
         "notes": "Desert climate, basalt dries fast. Wind is a major factor \u2014 often climbable when west-side crags are soaked."
       },
-      "last_go": "2026-12-09T18:05:25.816193+00:00"
+      "last_go": "2026-12-10T00:13:10.522837+00:00"
     },
     {
       "id": "little-si",
@@ -93,14 +98,14 @@
       "score": 34,
       "reasons": [
         "0.92\" rain in last 24h",
-        "Elevated humidity (76%)",
-        "1.28\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (71%)",
+        "0.91\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.92,
         "precip_48h": 1.0,
-        "precip_forecast_48h": 1.28,
-        "humidity": 76,
+        "precip_forecast_48h": 0.91,
+        "humidity": 71,
         "temp_f": 50.1,
         "windspeed_mph": 9.9
       },
@@ -118,19 +123,21 @@
       "id": "mt-erie",
       "name": "Mt. Erie",
       "region": "Anacortes / Fidalgo Island",
-      "signal": "go",
-      "score": 81,
+      "signal": "wait",
+      "score": 59,
       "reasons": [
         "0.28\" rain in last 24h (light)",
-        "Elevated humidity (81%)"
+        "Elevated humidity (85%)",
+        "Elevated wind (22 mph) \u2014 check before going",
+        "0.62\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.28,
         "precip_48h": 0.54,
-        "precip_forecast_48h": 0.42,
-        "humidity": 81,
-        "temp_f": 48.3,
-        "windspeed_mph": 16.8
+        "precip_forecast_48h": 0.62,
+        "humidity": 85,
+        "temp_f": 49.1,
+        "windspeed_mph": 21.7
       },
       "streamflow": null,
       "aqi": null,
@@ -140,7 +147,7 @@
         "elevation_ft": 1270,
         "notes": "Island climate \u2014 high humidity, slow drying. Needs 48h+ after rain to be reliable."
       },
-      "last_go": "2026-12-09T18:05:25.816193+00:00"
+      "last_go": "2026-12-10T00:13:10.522837+00:00"
     },
     {
       "id": "peshastin",
@@ -155,10 +162,10 @@
       "conditions": {
         "precip_24h": 0.44,
         "precip_48h": 0.46,
-        "precip_forecast_48h": 0.15,
-        "humidity": 55,
-        "temp_f": 44.1,
-        "windspeed_mph": 7.7
+        "precip_forecast_48h": 0.22,
+        "humidity": 63,
+        "temp_f": 41.1,
+        "windspeed_mph": 1.6
       },
       "streamflow": null,
       "aqi": null,
@@ -175,19 +182,19 @@
       "name": "Exit 38",
       "region": "I-90 Corridor / North Bend",
       "signal": "no-go",
-      "score": 8,
+      "score": 21,
       "reasons": [
         "1.11\" rain in last 24h",
-        "Very high humidity (93%) \u2014 rock stays damp",
-        "0.93\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (78%)",
+        "0.6\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 1.11,
         "precip_48h": 1.32,
-        "precip_forecast_48h": 0.93,
-        "humidity": 93,
-        "temp_f": 46.7,
-        "windspeed_mph": 5.5
+        "precip_forecast_48h": 0.6,
+        "humidity": 78,
+        "temp_f": 46.8,
+        "windspeed_mph": 5.2
       },
       "streamflow": null,
       "aqi": null,
@@ -207,17 +214,17 @@
       "score": 21,
       "reasons": [
         "0.76\" rain in last 24h",
-        "Elevated humidity (84%)",
-        "Below freezing (26.7\u00b0F) \u2014 ice risk",
-        "0.73\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (82%)",
+        "Below freezing (29.9\u00b0F) \u2014 ice risk",
+        "0.8\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.76,
         "precip_48h": 0.81,
-        "precip_forecast_48h": 0.73,
-        "humidity": 84,
-        "temp_f": 26.7,
-        "windspeed_mph": 11.5
+        "precip_forecast_48h": 0.8,
+        "humidity": 82,
+        "temp_f": 29.9,
+        "windspeed_mph": 8.8
       },
       "streamflow": null,
       "aqi": null,
@@ -241,10 +248,10 @@
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0,
-        "precip_forecast_48h": 0.06,
-        "humidity": 70,
-        "temp_f": 43.2,
-        "windspeed_mph": 8.7
+        "precip_forecast_48h": 0.03,
+        "humidity": 59,
+        "temp_f": 41.1,
+        "windspeed_mph": 10.1
       },
       "streamflow": null,
       "aqi": null,
@@ -254,7 +261,7 @@
         "elevation_ft": 3200,
         "notes": "High desert volcanic tuff dries fast and the climate is much drier than PNW. Often climbable year-round. Watch for seasonal raptor closures (Feb-Aug on some walls). Juniper Basin area dries fastest."
       },
-      "last_go": "2026-12-09T18:05:25.816193+00:00"
+      "last_go": "2026-12-10T00:13:10.522837+00:00"
     },
     {
       "id": "squamish-chief",
@@ -265,15 +272,15 @@
       "reasons": [
         "0.98\" rain in last 24h",
         "Elevated humidity (72%)",
-        "2.13\" rain forecasted \u2014 conditions deteriorating"
+        "2.57\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.98,
         "precip_48h": 1.68,
-        "precip_forecast_48h": 2.13,
+        "precip_forecast_48h": 2.57,
         "humidity": 72,
-        "temp_f": 45.8,
-        "windspeed_mph": 21.1
+        "temp_f": 45.0,
+        "windspeed_mph": 14.6
       },
       "streamflow": null,
       "aqi": null,
@@ -293,15 +300,15 @@
       "score": 55,
       "reasons": [
         "0.89\" rain in last 24h",
-        "1.85\" rain forecasted \u2014 conditions deteriorating"
+        "2.16\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 0.89,
         "precip_48h": 1.43,
-        "precip_forecast_48h": 1.85,
-        "humidity": 70,
-        "temp_f": 51.4,
-        "windspeed_mph": 6.3
+        "precip_forecast_48h": 2.16,
+        "humidity": 67,
+        "temp_f": 51.1,
+        "windspeed_mph": 10.3
       },
       "streamflow": null,
       "aqi": null,
@@ -318,25 +325,25 @@
       "name": "Miller River Boulders",
       "region": "Skykomish / US-2",
       "signal": "no-go",
-      "score": 6,
+      "score": 19,
       "reasons": [
         "1.15\" rain in last 24h",
-        "Very high humidity (88%) \u2014 rock stays damp",
-        "1.22\" rain forecasted \u2014 conditions deteriorating"
+        "Elevated humidity (77%)",
+        "1.65\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 1.15,
         "precip_48h": 1.66,
-        "precip_forecast_48h": 1.22,
-        "humidity": 88,
-        "temp_f": 46.6,
-        "windspeed_mph": 3.9
+        "precip_forecast_48h": 1.65,
+        "humidity": 77,
+        "temp_f": 45.5,
+        "windspeed_mph": 2.4
       },
       "streamflow": {
-        "cfs": 9340,
-        "trend": "rising",
+        "cfs": 18300,
+        "trend": "falling",
         "gauge_id": "12134500",
-        "fetched_at": "2026-12-10T00:13:25.139807+00:00"
+        "fetched_at": "2026-12-10T06:09:37.825074+00:00"
       },
       "aqi": null,
       "crag_meta": {
