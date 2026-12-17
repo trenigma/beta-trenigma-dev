@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T06:06:45.552883+00:00",
-  "generated_at_pacific": "2026-12-17 06:07 AM PST",
+  "generated_at": "2026-12-17T12:04:56.836708+00:00",
+  "generated_at_pacific": "2026-12-17 12:05 PM PST",
   "crags": [
     {
       "id": "index",
       "name": "Index Town Wall",
       "region": "Sky Valley / US-2",
       "signal": "wait",
-      "score": 54,
+      "score": 74,
       "reasons": [
-        "0.62\" rain in last 24h",
-        "Elevated humidity (85%)",
-        "1.07\" rain forecasted \u2014 conditions deteriorating"
+        "0.22\" rain in last 24h (light)",
+        "Elevated humidity (77%)",
+        "1.34\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0.62,
-        "precip_48h": 1.12,
-        "precip_forecast_48h": 1.07,
-        "humidity": 85,
-        "temp_f": 42.2,
-        "windspeed_mph": 5.2
+        "precip_24h": 0.22,
+        "precip_48h": 0.85,
+        "precip_forecast_48h": 1.34,
+        "humidity": 77,
+        "temp_f": 45.9,
+        "windspeed_mph": 8.0
       },
       "streamflow": {
-        "cfs": 4770,
-        "trend": "steady",
+        "cfs": 4550,
+        "trend": "falling",
         "gauge_id": "12134500",
-        "fetched_at": "2026-12-17T06:06:55.900599+00:00"
+        "fetched_at": "2026-12-17T12:05:07.436943+00:00"
       },
       "aqi": null,
       "crag_meta": {
@@ -41,19 +41,18 @@
       "name": "Leavenworth",
       "region": "Wenatchee River Valley",
       "signal": "wait",
-      "score": 76,
+      "score": 78,
       "reasons": [
-        "0.18\" rain in last 24h (light)",
-        "Elevated humidity (73%)",
-        "Cold (36.0\u00b0F) \u2014 slow drying"
+        "Elevated humidity (85%)",
+        "Cold (38.0\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
-        "precip_24h": 0.18,
-        "precip_48h": 0.18,
-        "precip_forecast_48h": 0.21,
-        "humidity": 73,
-        "temp_f": 36.0,
-        "windspeed_mph": 5.5
+        "precip_24h": 0.06,
+        "precip_48h": 0.24,
+        "precip_forecast_48h": 0.31,
+        "humidity": 85,
+        "temp_f": 38.0,
+        "windspeed_mph": 3.7
       },
       "streamflow": null,
       "aqi": null,
@@ -69,19 +68,18 @@
       "id": "vantage",
       "name": "Vantage",
       "region": "Columbia River Gorge",
-      "signal": "wait",
-      "score": 78,
+      "signal": "go",
+      "score": 88,
       "reasons": [
-        "Elevated humidity (72%)",
-        "Cold (34.7\u00b0F) \u2014 slow drying"
+        "Elevated humidity (72%)"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0,
         "precip_forecast_48h": 0,
         "humidity": 72,
-        "temp_f": 34.7,
-        "windspeed_mph": 7.0
+        "temp_f": 41.6,
+        "windspeed_mph": 1.7
       },
       "streamflow": null,
       "aqi": null,
@@ -97,20 +95,19 @@
       "id": "little-si",
       "name": "Little Si",
       "region": "North Bend / I-90",
-      "signal": "wait",
-      "score": 69,
+      "signal": "go",
+      "score": 84,
       "reasons": [
-        "0.56\" rain in last 48h",
-        "Elevated humidity (80%)",
-        "0.79\" rain forecasted \u2014 conditions deteriorating"
+        "0.29\" rain in last 24h (light)",
+        "0.78\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0.02,
-        "precip_48h": 0.56,
-        "precip_forecast_48h": 0.79,
-        "humidity": 80,
-        "temp_f": 44.1,
-        "windspeed_mph": 7.4
+        "precip_24h": 0.29,
+        "precip_48h": 0.3,
+        "precip_forecast_48h": 0.78,
+        "humidity": 65,
+        "temp_f": 46.5,
+        "windspeed_mph": 6.9
       },
       "streamflow": null,
       "aqi": null,
@@ -127,17 +124,18 @@
       "name": "Mt. Erie",
       "region": "Anacortes / Fidalgo Island",
       "signal": "wait",
-      "score": 75,
+      "score": 71,
       "reasons": [
-        "Very high humidity (91%) \u2014 rock stays damp"
+        "0.16\" rain in last 24h (light)",
+        "Very high humidity (89%) \u2014 rock stays damp"
       ],
       "conditions": {
-        "precip_24h": 0,
-        "precip_48h": 0.2,
-        "precip_forecast_48h": 0.39,
-        "humidity": 91,
-        "temp_f": 42.3,
-        "windspeed_mph": 8.6
+        "precip_24h": 0.16,
+        "precip_48h": 0.16,
+        "precip_forecast_48h": 0.24,
+        "humidity": 89,
+        "temp_f": 46.1,
+        "windspeed_mph": 15.6
       },
       "streamflow": null,
       "aqi": null,
@@ -157,16 +155,16 @@
       "score": 0,
       "reasons": [
         "Sandstone \u2014 never climb wet, damages rock",
-        "Elevated humidity (71%)",
-        "Cold (34.0\u00b0F) \u2014 slow drying"
+        "Elevated humidity (83%)",
+        "Cold (35.2\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
-        "precip_24h": 0.06,
-        "precip_48h": 0.07,
-        "precip_forecast_48h": 0.15,
-        "humidity": 71,
-        "temp_f": 34.0,
-        "windspeed_mph": 0.4
+        "precip_24h": 0.07,
+        "precip_48h": 0.13,
+        "precip_forecast_48h": 0.13,
+        "humidity": 83,
+        "temp_f": 35.2,
+        "windspeed_mph": 3.5
       },
       "streamflow": null,
       "aqi": null,
@@ -183,19 +181,19 @@
       "name": "Exit 38",
       "region": "I-90 Corridor / North Bend",
       "signal": "wait",
-      "score": 53,
+      "score": 68,
       "reasons": [
-        "0.72\" rain in last 48h",
-        "Very high humidity (91%) \u2014 rock stays damp",
-        "0.9\" rain forecasted \u2014 conditions deteriorating"
+        "0.41\" rain in last 24h (light)",
+        "Elevated humidity (71%)",
+        "1.18\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0.06,
-        "precip_48h": 0.72,
-        "precip_forecast_48h": 0.9,
-        "humidity": 91,
-        "temp_f": 40.5,
-        "windspeed_mph": 4.7
+        "precip_24h": 0.41,
+        "precip_48h": 0.46,
+        "precip_forecast_48h": 1.18,
+        "humidity": 71,
+        "temp_f": 45.0,
+        "windspeed_mph": 2.0
       },
       "streamflow": null,
       "aqi": null,
@@ -212,20 +210,20 @@
       "name": "Castle Rock",
       "region": "Tumwater Canyon / US-2",
       "signal": "no-go",
-      "score": 40,
+      "score": 46,
       "reasons": [
-        "0.48\" rain in last 24h (light)",
-        "Elevated humidity (78%)",
-        "Below freezing (24.4\u00b0F) \u2014 ice risk",
-        "0.56\" rain forecasted \u2014 conditions deteriorating"
+        "0.14\" rain in last 24h (light)",
+        "Elevated humidity (73%)",
+        "Below freezing (28.6\u00b0F) \u2014 ice risk",
+        "0.84\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0.48,
-        "precip_48h": 0.51,
-        "precip_forecast_48h": 0.56,
-        "humidity": 78,
-        "temp_f": 24.4,
-        "windspeed_mph": 12.0
+        "precip_24h": 0.14,
+        "precip_48h": 0.62,
+        "precip_forecast_48h": 0.84,
+        "humidity": 73,
+        "temp_f": 28.6,
+        "windspeed_mph": 7.1
       },
       "streamflow": null,
       "aqi": null,
@@ -241,19 +239,18 @@
       "id": "smith-rock",
       "name": "Smith Rock",
       "region": "Central Oregon",
-      "signal": "wait",
-      "score": 58,
+      "signal": "go",
+      "score": 100,
       "reasons": [
-        "Elevated humidity (77%)",
-        "Below freezing (28.4\u00b0F) \u2014 ice risk"
+        "Dry conditions, good temps"
       ],
       "conditions": {
-        "precip_24h": 0.04,
+        "precip_24h": 0,
         "precip_48h": 0.04,
-        "precip_forecast_48h": 0,
-        "humidity": 77,
-        "temp_f": 28.4,
-        "windspeed_mph": 7.8
+        "precip_forecast_48h": 0.02,
+        "humidity": 45,
+        "temp_f": 45.6,
+        "windspeed_mph": 11.2
       },
       "streamflow": null,
       "aqi": null,
@@ -269,21 +266,21 @@
       "id": "squamish-chief",
       "name": "The Chief",
       "region": "Squamish, BC",
-      "signal": "no-go",
-      "score": 43,
+      "signal": "wait",
+      "score": 50,
       "reasons": [
-        "1.44\" rain in last 48h",
-        "Elevated humidity (80%)",
-        "Cold (35.3\u00b0F) \u2014 slow drying",
-        "1.79\" rain forecasted \u2014 conditions deteriorating"
+        "0.18\" rain in last 24h (light)",
+        "Very high humidity (88%) \u2014 rock stays damp",
+        "Cold (38.1\u00b0F) \u2014 slow drying",
+        "2.77\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0,
-        "precip_48h": 1.44,
-        "precip_forecast_48h": 1.79,
-        "humidity": 80,
-        "temp_f": 35.3,
-        "windspeed_mph": 1.6
+        "precip_24h": 0.18,
+        "precip_48h": 0.18,
+        "precip_forecast_48h": 2.77,
+        "humidity": 88,
+        "temp_f": 38.1,
+        "windspeed_mph": 1.7
       },
       "streamflow": null,
       "aqi": null,
@@ -300,19 +297,19 @@
       "name": "Smoke Bluffs",
       "region": "Squamish, BC",
       "signal": "wait",
-      "score": 63,
+      "score": 76,
       "reasons": [
-        "1.03\" rain in last 48h",
-        "Elevated humidity (71%)",
-        "1.27\" rain forecasted \u2014 conditions deteriorating"
+        "0.14\" rain in last 24h (light)",
+        "Elevated humidity (85%)",
+        "2.31\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0,
-        "precip_48h": 1.03,
-        "precip_forecast_48h": 1.27,
-        "humidity": 71,
-        "temp_f": 41.6,
-        "windspeed_mph": 3.8
+        "precip_24h": 0.14,
+        "precip_48h": 0.14,
+        "precip_forecast_48h": 2.31,
+        "humidity": 85,
+        "temp_f": 43.4,
+        "windspeed_mph": 0.3
       },
       "streamflow": null,
       "aqi": null,
@@ -328,27 +325,26 @@
       "id": "miller-river",
       "name": "Miller River Boulders",
       "region": "Skykomish / US-2",
-      "signal": "no-go",
-      "score": 23,
+      "signal": "wait",
+      "score": 74,
       "reasons": [
-        "0.88\" rain in last 24h",
-        "Elevated humidity (75%)",
-        "Cold (38.8\u00b0F) \u2014 slow drying",
-        "0.92\" rain forecasted \u2014 conditions deteriorating"
+        "0.16\" rain in last 24h (light)",
+        "Elevated humidity (78%)",
+        "1.8\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
-        "precip_24h": 0.88,
-        "precip_48h": 1.13,
-        "precip_forecast_48h": 0.92,
-        "humidity": 75,
-        "temp_f": 38.8,
-        "windspeed_mph": 4.7
+        "precip_24h": 0.16,
+        "precip_48h": 1.04,
+        "precip_forecast_48h": 1.8,
+        "humidity": 78,
+        "temp_f": 44.1,
+        "windspeed_mph": 3.4
       },
       "streamflow": {
-        "cfs": 4770,
-        "trend": "steady",
+        "cfs": 4550,
+        "trend": "falling",
         "gauge_id": "12134500",
-        "fetched_at": "2026-12-17T06:07:10.001422+00:00"
+        "fetched_at": "2026-12-17T12:05:21.224813+00:00"
       },
       "aqi": null,
       "crag_meta": {
