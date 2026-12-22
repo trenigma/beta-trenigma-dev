@@ -1,24 +1,25 @@
 {
-  "generated_at": "2026-12-22T00:11:00.396047+00:00",
-  "generated_at_pacific": "2026-12-22 12:11 AM PST",
+  "generated_at": "2026-12-22T06:07:21.394445+00:00",
+  "generated_at_pacific": "2026-12-22 06:07 AM PST",
   "crags": [
     {
       "id": "index",
       "name": "Index Town Wall",
       "region": "Sky Valley / US-2",
       "signal": "wait",
-      "score": 61,
+      "score": 69,
       "reasons": [
         "0.46\" rain in last 24h (light)",
-        "Below freezing (29.3\u00b0F) \u2014 ice risk"
+        "Elevated humidity (80%)",
+        "Cold (33.5\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.46,
         "precip_48h": 0.85,
         "precip_forecast_48h": 0.34,
-        "humidity": 70,
-        "temp_f": 29.3,
-        "windspeed_mph": 4.7
+        "humidity": 80,
+        "temp_f": 33.5,
+        "windspeed_mph": 1.9
       },
       "streamflow": null,
       "aqi": null,
@@ -38,15 +39,15 @@
       "score": 42,
       "reasons": [
         "0.88\" rain in last 24h",
-        "Below freezing (24.1\u00b0F) \u2014 ice risk"
+        "Below freezing (22.8\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.88,
         "precip_48h": 0.88,
         "precip_forecast_48h": 0.04,
         "humidity": 48,
-        "temp_f": 24.1,
-        "windspeed_mph": 3.9
+        "temp_f": 22.8,
+        "windspeed_mph": 4.3
       },
       "streamflow": null,
       "aqi": null,
@@ -62,20 +63,12 @@
       "id": "vantage",
       "name": "Vantage",
       "region": "Columbia River Gorge",
-      "signal": "wait",
-      "score": 73,
+      "signal": "unknown",
+      "score": null,
       "reasons": [
-        "0.61\" rain in last 24h",
-        "Cold (32.0\u00b0F) \u2014 slow drying"
+        "Data unavailable"
       ],
-      "conditions": {
-        "precip_24h": 0.61,
-        "precip_48h": 0.61,
-        "precip_forecast_48h": 0.15,
-        "humidity": 58,
-        "temp_f": 32.0,
-        "windspeed_mph": 9.3
-      },
+      "conditions": null,
       "streamflow": null,
       "aqi": null,
       "crag_meta": {
@@ -94,16 +87,16 @@
       "score": 27,
       "reasons": [
         "0.65\" rain in last 24h",
-        "Elevated humidity (74%)",
-        "Below freezing (31.4\u00b0F) \u2014 ice risk"
+        "Elevated humidity (75%)",
+        "Below freezing (31.2\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.65,
         "precip_48h": 0.76,
         "precip_forecast_48h": 0.04,
-        "humidity": 74,
-        "temp_f": 31.4,
-        "windspeed_mph": 1.5
+        "humidity": 75,
+        "temp_f": 31.2,
+        "windspeed_mph": 3.7
       },
       "streamflow": null,
       "aqi": null,
@@ -123,16 +116,16 @@
       "score": 72,
       "reasons": [
         "0.23\" rain in last 24h (light)",
-        "Elevated humidity (83%)",
-        "Cold (32.6\u00b0F) \u2014 slow drying"
+        "Elevated humidity (81%)",
+        "Cold (33.1\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0.23,
         "precip_48h": 0.48,
         "precip_forecast_48h": 0,
-        "humidity": 83,
-        "temp_f": 32.6,
-        "windspeed_mph": 2.7
+        "humidity": 81,
+        "temp_f": 33.1,
+        "windspeed_mph": 0.8
       },
       "streamflow": null,
       "aqi": null,
@@ -153,15 +146,15 @@
       "reasons": [
         "0.9\" rain in last 24h",
         "Sandstone \u2014 never climb wet, damages rock",
-        "Below freezing (25.1\u00b0F) \u2014 ice risk"
+        "Below freezing (23.1\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.9,
         "precip_48h": 0.93,
         "precip_forecast_48h": 0.03,
         "humidity": 45,
-        "temp_f": 25.1,
-        "windspeed_mph": 4.9
+        "temp_f": 23.1,
+        "windspeed_mph": 6.3
       },
       "streamflow": null,
       "aqi": null,
@@ -178,19 +171,19 @@
       "name": "Exit 38",
       "region": "I-90 Corridor / North Bend",
       "signal": "no-go",
-      "score": 12,
+      "score": 0,
       "reasons": [
         "0.89\" rain in last 24h",
-        "Elevated humidity (81%)",
-        "Below freezing (26.8\u00b0F) \u2014 ice risk"
+        "Very high humidity (89%) \u2014 rock stays damp",
+        "Below freezing (28.4\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.89,
         "precip_48h": 1.09,
-        "precip_forecast_48h": 0.36,
-        "humidity": 81,
-        "temp_f": 26.8,
-        "windspeed_mph": 6.3
+        "precip_forecast_48h": 0.38,
+        "humidity": 89,
+        "temp_f": 28.4,
+        "windspeed_mph": 6.1
       },
       "streamflow": null,
       "aqi": null,
@@ -207,19 +200,18 @@
       "name": "Castle Rock",
       "region": "Tumwater Canyon / US-2",
       "signal": "no-go",
-      "score": 16,
+      "score": 28,
       "reasons": [
         "1.17\" rain in last 24h",
-        "Elevated humidity (79%)",
-        "Below freezing (7.2\u00b0F) \u2014 ice risk"
+        "Below freezing (6.7\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 1.17,
         "precip_48h": 1.36,
-        "precip_forecast_48h": 0.28,
-        "humidity": 79,
-        "temp_f": 7.2,
-        "windspeed_mph": 14.7
+        "precip_forecast_48h": 0.24,
+        "humidity": 68,
+        "temp_f": 6.7,
+        "windspeed_mph": 14.2
       },
       "streamflow": null,
       "aqi": null,
@@ -239,16 +231,16 @@
       "score": 56,
       "reasons": [
         "0.18\" rain in last 24h (light)",
-        "Elevated humidity (81%)",
-        "Below freezing (22.5\u00b0F) \u2014 ice risk"
+        "Elevated humidity (76%)",
+        "Below freezing (26.1\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.18,
         "precip_48h": 0.37,
-        "precip_forecast_48h": 0.11,
-        "humidity": 81,
-        "temp_f": 22.5,
-        "windspeed_mph": 3.5
+        "precip_forecast_48h": 0.02,
+        "humidity": 76,
+        "temp_f": 26.1,
+        "windspeed_mph": 4.9
       },
       "streamflow": null,
       "aqi": null,
@@ -267,16 +259,16 @@
       "signal": "wait",
       "score": 75,
       "reasons": [
-        "Low humidity (31%) \u2014 good drying conditions",
-        "Below freezing (25.5\u00b0F) \u2014 ice risk"
+        "Low humidity (24%) \u2014 good drying conditions",
+        "Below freezing (26.0\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.06,
         "precip_forecast_48h": 0,
-        "humidity": 31,
-        "temp_f": 25.5,
-        "windspeed_mph": 8.2
+        "humidity": 24,
+        "temp_f": 26.0,
+        "windspeed_mph": 3.2
       },
       "streamflow": null,
       "aqi": null,
@@ -292,19 +284,19 @@
       "id": "squamish-smoke-bluffs",
       "name": "Smoke Bluffs",
       "region": "Squamish, BC",
-      "signal": "go",
-      "score": 95,
+      "signal": "wait",
+      "score": 75,
       "reasons": [
-        "Low humidity (36%) \u2014 good drying conditions",
-        "Cold (33.5\u00b0F) \u2014 slow drying"
+        "Low humidity (30%) \u2014 good drying conditions",
+        "Below freezing (30.5\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0.03,
         "precip_forecast_48h": 0,
-        "humidity": 36,
-        "temp_f": 33.5,
-        "windspeed_mph": 9.0
+        "humidity": 30,
+        "temp_f": 30.5,
+        "windspeed_mph": 2.2
       },
       "streamflow": null,
       "aqi": null,
@@ -314,7 +306,7 @@
         "elevation_ft": 600,
         "notes": "The local's playground \u2014 lower elevation, well-traveled, and significantly faster-drying than The Chief. Often climbable a day after rain clears when the Chief is still weeping. Varied aspects mean some walls see sun most of the day. One of the best urban crags in North America."
       },
-      "last_go": "2026-12-21T18:04:27.636390+00:00"
+      "last_go": "2026-12-22T00:11:00.396047+00:00"
     },
     {
       "id": "miller-river",
@@ -324,15 +316,15 @@
       "score": 62,
       "reasons": [
         "0.31\" rain in last 24h (light)",
-        "Below freezing (28.0\u00b0F) \u2014 ice risk"
+        "Below freezing (26.6\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.31,
         "precip_48h": 0.52,
         "precip_forecast_48h": 0.15,
-        "humidity": 67,
-        "temp_f": 28.0,
-        "windspeed_mph": 4.9
+        "humidity": 53,
+        "temp_f": 26.6,
+        "windspeed_mph": 2.2
       },
       "streamflow": null,
       "aqi": null,
