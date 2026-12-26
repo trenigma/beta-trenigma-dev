@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-12-26T00:09:51.376971+00:00",
+  "generated_at_pacific": "2026-12-26 12:10 AM PST",
+  "crags": [
+    {
+      "id": "index",
+      "name": "Index Town Wall",
+      "region": "Sky Valley / US-2",
+      "signal": "no-go",
+      "score": 36,
+      "reasons": [
+        "1.35\" rain in last 24h",
+        "0.98\" rain forecasted \u2014 conditions deteriorating"
+      ],
+      "conditions": {
+        "precip_24h": 1.35,
+        "precip_48h": 1.66,
+        "precip_forecast_48h": 0.98,
+        "humidity": 42,
+        "temp_f": 41.0,
+        "windspeed_mph": 11.2
+      },
+      "streamflow": {
+        "cfs": 2760,
+        "trend": "steady",
+        "gauge_id": "12134500",
+        "fetched_at": "2026-12-26T00:09:59.696010+00:00"
+      },
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "south",
+        "elevation_ft": 900,
+        "notes": "Granite dries fast. Lower Wall sheds water quickly; Upper Wall slower after heavy rain."
+      },
+      "last_go": "2026-12-23T18:04:46.289397+00:00"
+    },
+    {
+      "id": "leavenworth",
+      "name": "Leavenworth",
+      "region": "Wenatchee River Valley",
+      "signal": "unknown",
+      "score": null,
+      "reasons": [
+        "Data unavailable"
+      ],
+      "conditions": null,
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "south",
+        "elevation_ft": 1100,
+        "notes": "Rain shadow effect \u2014 dries significantly faster than west-side crags. Icicle Canyon blocks moisture."
+      },
+      "last_go": "2026-12-22T12:05:37.241470+00:00"
+    },
+    {
+      "id": "vantage",
+      "name": "Vantage",
+      "region": "Columbia River Gorge",
+      "signal": "no-go",
+      "score": 45,
+      "reasons": [
+        "Very high humidity (87%) \u2014 rock stays damp",
+        "Below freezing (24.7\u00b0F) \u2014 ice risk"
+      ],
+      "conditions": {
+        "precip_24h": 0,
+        "precip_48h": 0,
+        "precip_forecast_48h": 0.24,
+        "humidity": 87,
+        "temp_f": 24.7,
+        "windspeed_mph": 9.6
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "basalt",
+        "aspect": "west",
+        "elevation_ft": 800,
+        "notes": "Desert climate, basalt dries fast. Wind is a major factor \u2014 often climbable when west-side crags are soaked."
+      },
+      "last_go": "2026-12-22T12:05:37.241470+00:00"
+    },
+    {
+      "id": "little-si",
+      "name": "Little Si",
+      "region": "North Bend / I-90",
+      "signal": "wait",
+      "score": 52,
+      "reasons": [
+        "0.8\" rain in last 24h",
+        "Cold (38.5\u00b0F) \u2014 slow drying"
+      ],
+      "conditions": {
+        "precip_24h": 0.8,
+        "precip_48h": 1.02,
+        "precip_forecast_48h": 0.45,
+        "humidity": 51,
+        "temp_f": 38.5,
+        "windspeed_mph": 8.4
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "south",
+        "elevation_ft": 1200,
+        "notes": "Wetter microclimate than Index. Higher humidity typical. Needs more drying time."
+      },
+      "last_go": "2026-12-24T06:07:08.383680+00:00"
+    },
+    {
+      "id": "mt-erie",
+      "name": "Mt. Erie",
+      "region": "Anacortes / Fidalgo Island",
+      "signal": "go",
+      "score": 80,
+      "reasons": [
+        "0.39\" rain in last 24h (light)",
+        "Cold (39.4\u00b0F) \u2014 slow drying"
+      ],
+      "conditions": {
+        "precip_24h": 0.39,
+        "precip_48h": 0.45,
+        "precip_forecast_48h": 0.47,
+        "humidity": 63,
+        "temp_f": 39.4,
+        "windspeed_mph": 9.7
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "varied",
+        "elevation_ft": 1270,
+        "notes": "Island climate \u2014 high humidity, slow drying. Needs 48h+ after rain to be reliable."
+      },
+      "last_go": "2026-12-23T18:04:46.289397+00:00"
+    },
+    {
+      "id": "peshastin",
+      "name": "Peshastin Pinnacles",
+      "region": "Cashmere / US-2",
+      "signal": "no-go",
+      "score": 0,
+      "reasons": [
+        "0.7\" rain in last 24h",
+        "Sandstone \u2014 never climb wet, damages rock",
+        "Below freezing (20.9\u00b0F) \u2014 ice risk"
+      ],
+      "conditions": {
+        "precip_24h": 0.7,
+        "precip_48h": 0.72,
+        "precip_forecast_48h": 0.21,
+        "humidity": 61,
+        "temp_f": 20.9,
+        "windspeed_mph": 3.6
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "sandstone",
+        "aspect": "south",
+        "elevation_ft": 1400,
+        "notes": "Sandstone \u2014 NEVER climb when wet. Holds water in pockets, damages rock when damp. Needs 48-72h after rain."
+      },
+      "last_go": "2026-12-14T06:12:46.410334+00:00"
+    },
+    {
+      "id": "exit-38",
+      "name": "Exit 38",
+      "region": "I-90 Corridor / North Bend",
+      "signal": "no-go",
+      "score": 30,
+      "reasons": [
+        "0.94\" rain in last 24h",
+        "Cold (36.4\u00b0F) \u2014 slow drying",
+        "Elevated wind (22 mph) \u2014 check before going"
+      ],
+      "conditions": {
+        "precip_24h": 0.94,
+        "precip_48h": 1.21,
+        "precip_forecast_48h": 0.47,
+        "humidity": 62,
+        "temp_f": 36.4,
+        "windspeed_mph": 21.6
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "metamorphic",
+        "aspect": "varied",
+        "elevation_ft": 1400,
+        "notes": "Closest sport climbing to Seattle. Metamorphic andesite dries slower than granite. Many walls face north or are shaded by forest \u2014 factor in extra drying time. Deception Crags is most popular; Far Side and Mt Washington have longer approaches."
+      },
+      "last_go": "2026-12-23T12:06:07.152571+00:00"
+    },
+    {
+      "id": "castle-rock",
+      "name": "Castle Rock",
+      "region": "Tumwater Canyon / US-2",
+      "signal": "no-go",
+      "score": 28,
+      "reasons": [
+        "0.89\" rain in last 24h",
+        "Below freezing (14.3\u00b0F) \u2014 ice risk",
+        "0.59\" rain forecasted \u2014 conditions deteriorating"
+      ],
+      "conditions": {
+        "precip_24h": 0.89,
+        "precip_48h": 0.93,
+        "precip_forecast_48h": 0.59,
+        "humidity": 54,
+        "temp_f": 14.3,
+        "windspeed_mph": 5.0
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "southwest",
+        "elevation_ft": 2200,
+        "notes": "Southwest-facing granite in Tumwater Canyon. Gets afternoon sun, dries reasonably fast. Home to Washington's first multipitch technical rock climb (Midway, 1948). Rock is polished from heavy traffic \u2014 friction matters more when damp."
+      },
+      "last_go": "2026-11-12T18:05:14.130849+00:00"
+    },
+    {
+      "id": "smith-rock",
+      "name": "Smith Rock",
+      "region": "Central Oregon",
+      "signal": "wait",
+      "score": 78,
+      "reasons": [
+        "Cold (35.3\u00b0F) \u2014 slow drying",
+        "Elevated wind (21 mph) \u2014 check before going"
+      ],
+      "conditions": {
+        "precip_24h": 0,
+        "precip_48h": 0,
+        "precip_forecast_48h": 0.02,
+        "humidity": 57,
+        "temp_f": 35.3,
+        "windspeed_mph": 20.6
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "volcanic tuff",
+        "aspect": "varied",
+        "elevation_ft": 3200,
+        "notes": "High desert volcanic tuff dries fast and the climate is much drier than PNW. Often climbable year-round. Watch for seasonal raptor closures (Feb-Aug on some walls). Juniper Basin area dries fastest."
+      },
+      "last_go": "2026-12-25T18:04:27.567716+00:00"
+    },
+    {
+      "id": "squamish-chief",
+      "name": "The Chief",
+      "region": "Squamish, BC",
+      "signal": "no-go",
+      "score": 20,
+      "reasons": [
+        "1.59\" rain in last 24h",
+        "Cold (34.2\u00b0F) \u2014 slow drying",
+        "2.26\" rain forecasted \u2014 conditions deteriorating"
+      ],
+      "conditions": {
+        "precip_24h": 1.59,
+        "precip_48h": 2.9,
+        "precip_forecast_48h": 2.26,
+        "humidity": 57,
+        "temp_f": 34.2,
+        "windspeed_mph": 2.7
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "south",
+        "elevation_ft": 2100,
+        "notes": "The big one. Massive south-facing granite wall \u2014 beautiful in good conditions but very slow to dry due to size and coastal moisture. Seeps can persist for days after heavy rain. Upper Chief dries slower than the base. Check the access society for any closures before heading up."
+      },
+      "last_go": "2026-12-06T06:06:58.801998+00:00"
+    },
+    {
+      "id": "squamish-smoke-bluffs",
+      "name": "Smoke Bluffs",
+      "region": "Squamish, BC",
+      "signal": "wait",
+      "score": 51,
+      "reasons": [
+        "0.74\" rain in last 24h",
+        "Cold (39.2\u00b0F) \u2014 slow drying",
+        "1.37\" rain forecasted \u2014 conditions deteriorating"
+      ],
+      "conditions": {
+        "precip_24h": 0.74,
+        "precip_48h": 1.09,
+        "precip_forecast_48h": 1.37,
+        "humidity": 60,
+        "temp_f": 39.2,
+        "windspeed_mph": 6.2
+      },
+      "streamflow": null,
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granite",
+        "aspect": "varied",
+        "elevation_ft": 600,
+        "notes": "The local's playground \u2014 lower elevation, well-traveled, and significantly faster-drying than The Chief. Often climbable a day after rain clears when the Chief is still weeping. Varied aspects mean some walls see sun most of the day. One of the best urban crags in North America."
+      },
+      "last_go": "2026-12-24T18:04:39.993197+00:00"
+    },
+    {
+      "id": "miller-river",
+      "name": "Miller River Boulders",
+      "region": "Skykomish / US-2",
+      "signal": "no-go",
+      "score": 20,
+      "reasons": [
+        "1.24\" rain in last 24h",
+        "Cold (38.8\u00b0F) \u2014 slow drying",
+        "0.74\" rain forecasted \u2014 conditions deteriorating"
+      ],
+      "conditions": {
+        "precip_24h": 1.24,
+        "precip_48h": 1.31,
+        "precip_forecast_48h": 0.74,
+        "humidity": 54,
+        "temp_f": 38.8,
+        "windspeed_mph": 7.6
+      },
+      "streamflow": {
+        "cfs": 2760,
+        "trend": "steady",
+        "gauge_id": "12134500",
+        "fetched_at": "2026-12-26T00:10:22.349591+00:00"
+      },
+      "aqi": null,
+      "crag_meta": {
+        "rock_type": "granodiorite",
+        "aspect": "mixed",
+        "elevation_ft": 1266,
+        "notes": "Deep forest setting, slow drying. 6 sub-areas: Morpheus, Paradise, Prospect, Hideout, Jungle Gym, Apex. 205 problems. Needs significant dry time after rain."
+      },
+      "last_go": "2026-12-23T18:04:46.289397+00:00"
+    }
+  ]
+}
