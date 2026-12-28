@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T00:11:40.108130+00:00",
-  "generated_at_pacific": "2026-12-28 12:11 AM PST",
+  "generated_at": "2026-12-28T06:10:03.754136+00:00",
+  "generated_at_pacific": "2026-12-28 06:10 AM PST",
   "crags": [
     {
       "id": "index",
@@ -10,21 +10,21 @@
       "score": 100,
       "reasons": [
         "0.18\" rain in last 24h (light)",
-        "Low humidity (37%) \u2014 good drying conditions"
+        "Low humidity (39%) \u2014 good drying conditions"
       ],
       "conditions": {
         "precip_24h": 0.18,
         "precip_48h": 0.45,
-        "precip_forecast_48h": 0.17,
-        "humidity": 37,
-        "temp_f": 44.8,
-        "windspeed_mph": 13.2
+        "precip_forecast_48h": 0.1,
+        "humidity": 39,
+        "temp_f": 43.9,
+        "windspeed_mph": 10.9
       },
       "streamflow": {
-        "cfs": 2660,
-        "trend": "steady",
+        "cfs": 2630,
+        "trend": "rising",
         "gauge_id": "12134500",
-        "fetched_at": "2026-12-28T00:11:50.603645+00:00"
+        "fetched_at": "2026-12-28T06:10:09.112500+00:00"
       },
       "aqi": null,
       "crag_meta": {
@@ -33,7 +33,7 @@
         "elevation_ft": 900,
         "notes": "Granite dries fast. Lower Wall sheds water quickly; Upper Wall slower after heavy rain."
       },
-      "last_go": "2026-12-27T18:04:15.149538+00:00"
+      "last_go": "2026-12-28T00:11:40.108130+00:00"
     },
     {
       "id": "leavenworth",
@@ -43,15 +43,15 @@
       "score": 66,
       "reasons": [
         "0.27\" rain in last 24h (light)",
-        "Below freezing (29.5\u00b0F) \u2014 ice risk"
+        "Below freezing (28.9\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.27,
         "precip_48h": 0.27,
         "precip_forecast_48h": 0,
-        "humidity": 60,
-        "temp_f": 29.5,
-        "windspeed_mph": 7.0
+        "humidity": 52,
+        "temp_f": 28.9,
+        "windspeed_mph": 6.1
       },
       "streamflow": null,
       "aqi": null,
@@ -68,19 +68,19 @@
       "name": "Vantage",
       "region": "Columbia River Gorge",
       "signal": "wait",
-      "score": 74,
+      "score": 54,
       "reasons": [
         "0.32\" rain in last 24h (light)",
         "Elevated humidity (77%)",
-        "Cold (32.8\u00b0F) \u2014 slow drying"
+        "Below freezing (31.5\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.32,
         "precip_48h": 0.32,
         "precip_forecast_48h": 0,
         "humidity": 77,
-        "temp_f": 32.8,
-        "windspeed_mph": 5.3
+        "temp_f": 31.5,
+        "windspeed_mph": 7.7
       },
       "streamflow": null,
       "aqi": null,
@@ -105,9 +105,9 @@
         "precip_24h": 0.12,
         "precip_48h": 0.19,
         "precip_forecast_48h": 0.1,
-        "humidity": 42,
-        "temp_f": 44.7,
-        "windspeed_mph": 13.8
+        "humidity": 40,
+        "temp_f": 44.8,
+        "windspeed_mph": 11.4
       },
       "streamflow": null,
       "aqi": null,
@@ -117,7 +117,7 @@
         "elevation_ft": 1200,
         "notes": "Wetter microclimate than Index. Higher humidity typical. Needs more drying time."
       },
-      "last_go": "2026-12-27T18:04:15.149538+00:00"
+      "last_go": "2026-12-28T00:11:40.108130+00:00"
     },
     {
       "id": "mt-erie",
@@ -131,10 +131,10 @@
       "conditions": {
         "precip_24h": 0.11,
         "precip_48h": 0.11,
-        "precip_forecast_48h": 0.22,
-        "humidity": 49,
-        "temp_f": 44.8,
-        "windspeed_mph": 11.1
+        "precip_forecast_48h": 0.46,
+        "humidity": 48,
+        "temp_f": 45.1,
+        "windspeed_mph": 12.5
       },
       "streamflow": null,
       "aqi": null,
@@ -144,27 +144,18 @@
         "elevation_ft": 1270,
         "notes": "Island climate \u2014 high humidity, slow drying. Needs 48h+ after rain to be reliable."
       },
-      "last_go": "2026-12-27T18:04:15.149538+00:00"
+      "last_go": "2026-12-28T00:11:40.108130+00:00"
     },
     {
       "id": "peshastin",
       "name": "Peshastin Pinnacles",
       "region": "Cashmere / US-2",
-      "signal": "no-go",
-      "score": 0,
+      "signal": "unknown",
+      "score": null,
       "reasons": [
-        "0.3\" rain in last 24h (light)",
-        "Sandstone \u2014 never climb wet, damages rock",
-        "Below freezing (27.5\u00b0F) \u2014 ice risk"
+        "Data unavailable"
       ],
-      "conditions": {
-        "precip_24h": 0.3,
-        "precip_48h": 0.3,
-        "precip_forecast_48h": 0,
-        "humidity": 55,
-        "temp_f": 27.5,
-        "windspeed_mph": 7.5
-      },
+      "conditions": null,
       "streamflow": null,
       "aqi": null,
       "crag_meta": {
@@ -179,20 +170,18 @@
       "id": "exit-38",
       "name": "Exit 38",
       "region": "I-90 Corridor / North Bend",
-      "signal": "wait",
-      "score": 75,
+      "signal": "go",
+      "score": 97,
       "reasons": [
-        "0.13\" rain in last 24h (light)",
-        "Cold (39.5\u00b0F) \u2014 slow drying",
-        "Elevated wind (22 mph) \u2014 check before going"
+        "0.13\" rain in last 24h (light)"
       ],
       "conditions": {
         "precip_24h": 0.13,
         "precip_48h": 0.19,
-        "precip_forecast_48h": 0.02,
-        "humidity": 51,
-        "temp_f": 39.5,
-        "windspeed_mph": 21.9
+        "precip_forecast_48h": 0.06,
+        "humidity": 43,
+        "temp_f": 40.7,
+        "windspeed_mph": 18.3
       },
       "streamflow": null,
       "aqi": null,
@@ -212,15 +201,15 @@
       "score": 49,
       "reasons": [
         "0.6\" rain in last 24h",
-        "Below freezing (19.6\u00b0F) \u2014 ice risk"
+        "Below freezing (18.4\u00b0F) \u2014 ice risk"
       ],
       "conditions": {
         "precip_24h": 0.6,
         "precip_48h": 0.63,
         "precip_forecast_48h": 0.03,
-        "humidity": 57,
-        "temp_f": 19.6,
-        "windspeed_mph": 10.6
+        "humidity": 56,
+        "temp_f": 18.4,
+        "windspeed_mph": 11.2
       },
       "streamflow": null,
       "aqi": null,
@@ -239,16 +228,16 @@
       "signal": "go",
       "score": 95,
       "reasons": [
-        "Low humidity (39%) \u2014 good drying conditions",
-        "Cold (39.3\u00b0F) \u2014 slow drying"
+        "Low humidity (38%) \u2014 good drying conditions",
+        "Cold (39.6\u00b0F) \u2014 slow drying"
       ],
       "conditions": {
         "precip_24h": 0,
         "precip_48h": 0,
         "precip_forecast_48h": 0,
-        "humidity": 39,
-        "temp_f": 39.3,
-        "windspeed_mph": 18.1
+        "humidity": 38,
+        "temp_f": 39.6,
+        "windspeed_mph": 19.2
       },
       "streamflow": null,
       "aqi": null,
@@ -258,25 +247,26 @@
         "elevation_ft": 3200,
         "notes": "High desert volcanic tuff dries fast and the climate is much drier than PNW. Often climbable year-round. Watch for seasonal raptor closures (Feb-Aug on some walls). Juniper Basin area dries fastest."
       },
-      "last_go": "2026-12-27T18:04:15.149538+00:00"
+      "last_go": "2026-12-28T00:11:40.108130+00:00"
     },
     {
       "id": "squamish-chief",
       "name": "The Chief",
       "region": "Squamish, BC",
       "signal": "no-go",
-      "score": 30,
+      "score": 35,
       "reasons": [
         "2.4\" rain in last 24h",
-        "1.93\" rain forecasted \u2014 conditions deteriorating"
+        "Low humidity (33%) \u2014 good drying conditions",
+        "1.65\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 2.4,
         "precip_48h": 2.71,
-        "precip_forecast_48h": 1.93,
-        "humidity": 40,
-        "temp_f": 41.9,
-        "windspeed_mph": 13.1
+        "precip_forecast_48h": 1.65,
+        "humidity": 33,
+        "temp_f": 43.9,
+        "windspeed_mph": 19.3
       },
       "streamflow": null,
       "aqi": null,
@@ -296,16 +286,16 @@
       "score": 51,
       "reasons": [
         "1.11\" rain in last 24h",
-        "Low humidity (38%) \u2014 good drying conditions",
-        "0.93\" rain forecasted \u2014 conditions deteriorating"
+        "Low humidity (32%) \u2014 good drying conditions",
+        "0.79\" rain forecasted \u2014 conditions deteriorating"
       ],
       "conditions": {
         "precip_24h": 1.11,
         "precip_48h": 1.49,
-        "precip_forecast_48h": 0.93,
-        "humidity": 38,
-        "temp_f": 47.4,
-        "windspeed_mph": 2.4
+        "precip_forecast_48h": 0.79,
+        "humidity": 32,
+        "temp_f": 49.5,
+        "windspeed_mph": 8.7
       },
       "streamflow": null,
       "aqi": null,
@@ -322,17 +312,18 @@
       "name": "Miller River Boulders",
       "region": "Skykomish / US-2",
       "signal": "go",
-      "score": 95,
+      "score": 100,
       "reasons": [
-        "0.22\" rain in last 24h (light)"
+        "0.22\" rain in last 24h (light)",
+        "Low humidity (36%) \u2014 good drying conditions"
       ],
       "conditions": {
         "precip_24h": 0.22,
         "precip_48h": 0.36,
-        "precip_forecast_48h": 0.13,
-        "humidity": 46,
-        "temp_f": 42.1,
-        "windspeed_mph": 9.7
+        "precip_forecast_48h": 0.14,
+        "humidity": 36,
+        "temp_f": 44.0,
+        "windspeed_mph": 8.2
       },
       "streamflow": null,
       "aqi": null,
@@ -342,7 +333,7 @@
         "elevation_ft": 1266,
         "notes": "Deep forest setting, slow drying. 6 sub-areas: Morpheus, Paradise, Prospect, Hideout, Jungle Gym, Apex. 205 problems. Needs significant dry time after rain."
       },
-      "last_go": "2026-12-27T18:04:15.149538+00:00"
+      "last_go": "2026-12-28T00:11:40.108130+00:00"
     }
   ]
 }
